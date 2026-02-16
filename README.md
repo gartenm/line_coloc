@@ -10,7 +10,7 @@ periphery. The median of the 3 highest intensities was recorded as
 membrane fluorescence intensity. As the membrane was segmented to 
 obtain the membrane fluorescence intensity, the intensity can be used 
 without further thresholding for calculation of the 
-Pearson Correlation Coefficient. (yet a thesholded value is also
+Pearson Correlation Coefficient. (Yet a thesholded value is also
 calculated).
 
 The two channels are distinguished by containing "GFP" and "mRuby" in the
